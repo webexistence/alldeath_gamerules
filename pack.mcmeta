@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "requires mod ALL Death Messages: https://modrinth.com/mod/all-death-messages",
+    "min_format": [107, 1],
+    "max_format": [107, 1]
+  }
+}
